@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Page</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+        }
+
+        h1 {
+            cursor: pointer;
+        }
+
+        #message {
+            margin-top: 20px;
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Animal Name -->
+    <h1 id="animal"
+        onmouseover="changeName()"
+        onmouseout="originalName()">
+        Lion
+    </h1>
+
+    <!-- Message -->
+    <p id="message"></p>
+
+    <script>
+        function changeName() {
+            document.getElementById("animal").innerText = "King of Jungle ";
+        }
+
+        function originalName() {
+            document.getElementById("animal").innerText = "Lion";
+        }
+
+        // setTimeout message
+        setTimeout(function() {
+            document.getElementById("message").innerText = "Welcome to the Animal Page!";
+        }, 3000); // 3 seconds
+    </script>
+
+</body>
+</html>

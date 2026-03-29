@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fixed Div Layout</title>
+    <style>
+        /* Paragraph styling */
+        p {
+            margin: 20px;
+        }
+
+        /* Fixed div on right */
+        div {
+            height: 150px;
+            width: 150px;
+            background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470');
+            background-size: cover;
+            color: white;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            position: fixed;   /* stays fixed on scroll */
+            right: 0;          /* right end */
+            top: 100px;        /* some space from top */
+
+            z-index: 1000;     /* stays on top */
+        }
+    </style>
+</head>
+<body>
+
+    <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+    </p>
+
+    <div>Love Nature</div>
+
+    <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+    </p>
+
+</body>
+</html>

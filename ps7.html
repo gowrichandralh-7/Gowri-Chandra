@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query Example</title>
+    <style>
+        div {
+            height: 200px;
+            width: 200px;
+            background-color: black; /* default */
+        }
+
+        /* less than 300px */
+        @media (max-width: 299px) {
+            div {
+                background-color: green;
+            }
+        }
+
+        /* 300px to 399px */
+        @media (min-width: 300px) and (max-width: 399px) {
+            div {
+                background-color: pink;
+            }
+        }
+
+        /* 400px to 599px */
+        @media (min-width: 400px) and (max-width: 599px) {
+            div {
+                background-color: red;
+            }
+        }
+
+        /* above 600px */
+        @media (min-width: 600px) {
+            div {
+                background-color: blue;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div></div>
+
+</body>
+</html>
